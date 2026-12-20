@@ -14,6 +14,7 @@ def main():
     # edit ever breaks the cap.
     assert 1 <= len(LINE) <= 200, f"line is {len(LINE)} characters"
     assert "\n" not in LINE
+    assert LINE.strip() == LINE and LINE.endswith("late.")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
